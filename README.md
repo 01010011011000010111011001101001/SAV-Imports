@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-vector.svg" alt="SAV Imports" width="900">
+<img src="assets/sav-splash-banner.png" alt="SAV Imports" width="900">
 
 # SAV Imports
 ### Vehicle Studio — v1.0
