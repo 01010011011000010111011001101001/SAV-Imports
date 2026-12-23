@@ -34,11 +34,11 @@ SAV Imports takes a reviewed 3D vehicle model through a visual fitting workflow,
 
 - **Visual geometry review** — detect and refine individual meshes, connected pieces and smaller triangle regions; undo corrections without destructive edits.
 - **Donor fitting** — compare seat positions, wheelbases, alignment and wheel placement using a verified compatible donor.
-- **Moving parts** — reviewed doors, bonnets, boots, wheels and steering, with experimental motion work for glass and passenger-side hinges.
+- **Moving parts** — reviewed doors, bonnets, boots, wheels and steering, including separately reviewed rolling side glass and passenger-side hinge motion.
 - **Fit Lights** — pick actual LED or bulb surfaces instead of glazing, with independent headlight, tail-light and brake-light assignments.
 - **Paint workshop** — body and trim colours, separate rim finishes, gradients and custom tyre sidewalls; performance and detailed garage modes.
 - **Portable workflow** — a Windows executable is planned for the release channel; install packages are generated from reviewed inputs and local compatible resources.
-- **Finished-car collection** — a separate versioned catalog is being prepared so creators can choose individual vehicles to import when the collection goes live.
+- **Finished-car collection** — a separate versioned catalog lets users browse thumbnails and select individual finished cars. Catalog hosting is private during testing.
 
 ## Development status
 
@@ -49,11 +49,12 @@ This repository is being prepared for its first public release. The first rollou
 | GLB import, visual review, manual corrections and fit | Working in local tests |
 | Wheel motion, driver door, bonnet and boot | Demonstrated in-game on a reviewed vehicle |
 | Body and tyre texture isolation | Demonstrated in-game on a reviewed vehicle |
-| Passenger door and rolling glass | In development; live validation pending |
+| Passenger door and rolling glass | Native diagnostic package installed; live validation underway |
 | Separate brake/tail lights and hazard flashing | Source checks passed; live validation pending |
 | Road-projected headlights and genuine collision deformation | Experimental / not supported as finished features |
 | Additional model formats | Not supported in the first release |
-| Online vehicle catalog | Catalog structure planned; downloads not yet live |
+| Finished GLB round-trip and selective catalog downloads | Exact saved-model round-trip and offline UI tests passed; uploads not live |
+| Per-model spawn queues and non-blocking notifications | Offline tests passed; live validation underway |
 
 ## Requirements
 
@@ -66,9 +67,9 @@ This repository is being prepared for its first public release. The first rollou
 
 **SAV Imports:** [GitHub Releases](../../releases) will carry program builds and release notes.
 
-**Finished vehicles:** [SAV Imports Vehicles](https://github.com/01010011011000010111011001101001/SAV-Imports-Vehicles) will carry a separate catalog and individual vehicle data. Cars and the program will have independent versions and release schedules.
+**Finished vehicles:** [SAV Imports Vehicles](https://github.com/01010011011000010111011001101001/SAV-Imports-Vehicles) will carry a separate catalog and individual vehicle data. Cars and the program will have independent versions and release schedules. A self-contained Finished GLB includes the fitted model, original model, fit manifest and editable SAV project, so it can be installed or reopened without refitting twice.
 
-No automatic installation or background downloads are promised. Only select the vehicles you want when updates become available.
+No background downloads or automatic game installations. Only select the vehicles you want when updates become available.
 
 ## Community
 
