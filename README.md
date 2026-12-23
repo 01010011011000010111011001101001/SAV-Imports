@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="SAV Imports" width="112" />
+<img src="assets/banner-vector.svg" alt="SAV Imports Vehicle Studio" width="100%" />
 
 # SAV IMPORTS
 
