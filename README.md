@@ -1,95 +1,115 @@
 <div align="center">
 
-<img src="assets/banner-vector.svg" alt="SAV Imports Vehicle Studio" width="100%" />
+<img src="assets/banner-vector.svg" alt="SAV Imports" width="900">
 
-# SAV IMPORTS
+# SAV Imports
+### Vehicle Studio — v1.0
 
-### Your models. Your cars. Your garage.
+**Import. Fit. Personalise. Install.**
 
-**A complete visual workflow for importing, fitting, styling and installing your own vehicles in GTA VI Story Mode.**
+![Version](https://img.shields.io/badge/version-1.0-9C59C7)
+![Platform](https://img.shields.io/badge/platform-Windows-7352A0)
+![Formats](https://img.shields.io/badge/import-GLB%20%7C%20FBX%20%7C%20ZDR-E38CE5)
 
-[![Release](https://img.shields.io/badge/VERSION-1.0-FF61B6?style=for-the-badge&labelColor=18121F)](../../releases) [![Formats](https://img.shields.io/badge/IMPORT-GLB%20%7C%20ZDR%20%7C%20FBX-9B62DE?style=for-the-badge&labelColor=18121F)](#supported-formats) [![Windows](https://img.shields.io/badge/PLATFORM-WINDOWS-FF61B6?style=for-the-badge&labelColor=18121F)](#requirements)
-
-**[Download v1.0](../../releases)** · [Vehicle Collection](https://github.com/01010011011000010111001101001/SAV-Imports-Vehicles) · [Report an issue](../../issues)
+[Download](../../releases/latest) · [Get started](#get-started) · [Features](#features) · [Build files & source](#build-files--source)
 
 </div>
 
----
+## Your garage, your way
 
-## Build a car that feels like yours
+![Paint Studio with a purple Toyota Supra GT500 on the rotating podium](assets/paint-studio.jpg)
 
-SAV Imports puts the whole vehicle preparation workflow into one studio. Bring in your model, review the moving parts, align it to a compatible donor, change its stance and finish, then export an installable car. Your source model stays intact.
+*Paint Studio: inspect finish, materials and wheel styling under showroom lighting.*
 
-| 01 · IMPORT | 02 · REVIEW | 03 · FIT |
-|:---|:---|:---|
-| Open a model or an editable SAV project. | Detect and manually refine wheels, doors, panels, windows and steering. | Compare donors, align the steering reference and fine-tune body position and wheel size. |
-| **04 · CUSTOMISE** | **05 · PAINT** | **06 · INSTALL** |
-| Change complete wheel sets, add spoilers or custom attachments and set camber. | Personalise finishes, colours, gradients and tyre text in the garage. | Export a fitted GLB and native props; install to a verified compatible runner. |
+![Complex Garage with vehicles displayed on lifts](assets/complex-garage.jpg)
 
-## Get started · two downloads
+*Complex Garage: an example user-installed collection. Cars shown are not necessarily included in the release.*
 
-1. Open **[Releases](../../releases)** and download the v1.0 application and **SAV Imports Donors.zip**.
-2. Keep the two files in the same folder. Leave the ZIP compressed; the application validates and restores its matching cache on request.
-3. Start SAV Imports. Choose **Performance Garage** for a lightweight workspace or **Complex Garage** for the detailed showroom.
-4. Import your model or browse the ready-car catalog. Review and fit it, then follow **Export & Install** to select a compatible runner. Supply the authorized local native resources when prompted.
-5. In Story Mode, open the shared SAV Imports menu using the key you chose in the installer.
+| Performance Garage | Complex Garage |
+| --- | --- |
+| Lightweight scene for faster editing | Detailed workshop environment |
+| Focus on the selected vehicle | Expandable space and installed cars displayed on lifts |
+| Lower visual overhead | Richer lighting, props and showroom details |
 
-> The donor ZIP is lossless. Its extracted byte count and SHA-256 are checked before use. Refer to the release integrity information to verify your downloads. No background installations or changes to original game archives are intended.
+> [!TIP]
+> Choose Performance Garage if you prefer responsiveness or are working on a lower-spec PC. Switch to Complex Garage for the full workshop presentation.
 
-## Everything in one studio
+## Get started
 
-- **Visual review:** automatic candidate detection, manual triangle and connected-surface selection, previews and undo.
-- **Moving geometry:** reviewed wheels, doors, bonnets, boots, steering and rolling side glass. Motion depends on the actual model and compatible donor.
-- **Precision fit:** transparent donor comparison, steering alignment, automatic tyre-floor lock with a manual recheck, axle and wheel size controls.
-- **Parts library:** matched rim-and-tyre assemblies, complete spoilers, steering options and a racing seat; custom compatible GLB/ZDR parts can be attached to explicitly chosen body or moving-part targets.
-- **Stance:** independent front/rear camber, width and positioning. The tilted wheel rotation axis follows the wheel assembly.
-- **Paint room:** body and trim colours, gradients, applicable rim finishes, tyre lettering and two garage detail modes.
-- **Optional Fit Lights:** only fit lights when you choose to; surface assignment and preview are explicit.
-- **Finished GLBs:** export automatically saves an editable fitted model that can be reopened without starting the fit again.
-- **Runner setup:** detect compatible runners, choose a different path, configure one shared menu key, and request VISE installation or repair when needed.
+1. Download the Windows executable and **SAV.Imports.Donors.zip** from [Releases](../../releases/latest).
+2. Place both downloads in the same writable folder. Leave the donor ZIP compressed; SAV Imports locates and verifies it automatically.
+3. Open SAV Imports and allow the first cache restore to complete.
+4. Import a compatible model, review its parts, fit it to a prepared donor, and open Paint Studio.
+5. Use Export & Install with an explicitly compatible runner and local native resources.
+
+> [!IMPORTANT]
+> The compressed donor cache is lossless. The app verifies both the archive and extracted data. Keep the EXE and ZIP together for first startup. Allow additional free space for extraction and working files.
+
+## Features
+
+### Import & review
+- GLB, compatible static binary FBX, and supported ZDR model import.
+- Automatic scale normalization and editable orientation.
+- Part detection and manual selection for wheels, doors, bonnet, boot, rolling side glass, lights and stock steering.
+- Colour-coded ownership, part preview, test movement and manual correction.
+- Guided workflow with precision controls available when needed.
+
+### Fit & customise
+- Prepared donor comparison and steering-position alignment.
+- Automatic tyre-floor alignment, plus manual recheck.
+- Wheel size, width, position and front/rear/both adjustment; camber at the final fit stage.
+- Replacement wheel sets, assembled spoilers and a race-seat attachment.
+- Compact axis-constrained movement and rotation for supported props.
+- Fitted GLB and embedded project recipe for reopening a prepared car.
+
+### Paint Studio
+- Body paint, supported material assignment, gloss, gradients and wheel finishes.
+- Tyre-sidewall text, font, size, repeats and supported colour controls.
+- Preview changes on the showroom podium before exporting.
+- Built-in Toyota Supra GT500 and Lancia 037 Stradale starter vehicles.
+
+### Garage & installation
+- Performance and Complex Garage options.
+- Browse installed cars on workshop lifts; manage and revisit fitted cars.
+- Export compatible native ZDR assets using verified local tools and resources.
+- Shared SAV Imports menu binding for installed vehicles.
+- VISE compatibility preflight and repair options where applicable.
+- Program updates via GitHub Releases; separate future vehicle-catalog updates.
+
+> [!NOTE]
+> Automatic detection and paint support depend on the source mesh and materials. Imported tyre-sidewall colour is not supported. Replacement steering wheels are disabled in v1.0 while their fit/rotation workflow is improved; stock steering is retained.
 
 ## Supported formats
 
-| Format | Scope |
-|:---|:---|
-| **GLB** | Primary editable model format. |
-| **ZDR** | Supported standalone drawable geometry; native material appearance may require manual confirmation. |
-| **FBX** | Compatible static binary FBX with supported geometry and textures; not every FBX layout is supported. |
+| Import | Scope | Output |
+| --- | --- | --- |
+| GLB | Vehicle and supported part meshes | Editable fitted GLB; compatible native ZDR export |
+| FBX | Supported static binary FBX subset | Editable fitted GLB; compatible native ZDR export |
+| ZDR | Supported native drawable input | Compatible native ZDR export |
 
-The app reports unsupported layouts rather than silently producing incomplete geometry. ZFT input, arbitrary rigs/animations and true collision deformation are not claimed as finished features.
+Native export requires compatible prepared resources and toolchain. A fresh game installation alone is not enough to generate every required native rig.
 
 ## Requirements
 
-- Windows 64-bit PC, compatible legally obtained game build and verified compatible runner.
-- Authorized matching donor data and local native export resources as required by the selected runner. The donor cache is separate from the application.
-- A model you own or have permission to use; adequate storage and memory. Performance Garage is recommended on lower-spec systems.
+- 64-bit Windows and a supported OpenGL-capable graphics device.
+- Sufficient free disk space for the portable executable, cache extraction and working files.
+- A compatible local runner and verified native resources for in-game installation.
+- A lawful copy of the game and permission to use the models and parts you import.
+
+Original game files are not intended to be modified. Use verified installation locations and keep backups. Offline validation is distinct from in-game compatibility.
 
 ## Release & content updates
 
-**Program:** use the settings menu's app release link or [GitHub Releases](../../releases) for new versions. The application and donor cache are separate so they can be versioned independently.
-
-**Parts & vehicles:** the catalog has its own explicit update controls, allowing verified parts and additional finished cars to be released without rebuilding the application. The [SAV Imports Vehicles](https://github.com/01010011011000010111001101001/SAV-Imports-Vehicles) collection is reserved for future content updates.
-
-## What has been tested
-
-Local development tests exercised GLB and supported ZDR import, native payload construction, a binary FBX Range Rover import through installation and in-game spawn, editable fitted GLB round trips, parts and tilted wheel fitting, a spoiler in-game, manual window selection and isolated donor-cache restoration. Some model-specific material, lighting and animation behaviours still require in-game confirmation. Not every vehicle geometry supports every feature.
-
-SAV Imports is an independent creator tool for **Story Mode**, not an official Rockstar Games product or online multiplayer modification.
+[Program releases](../../releases) are separate from the vehicle catalogue. The donor cache and application are separate downloads, so subsequent updates need not replace the entire cache automatically.
 
 ## Build files & source
 
-Want to inspect exactly how it works, build it yourself or contribute improvements?
-
-**[SAV Imports — Build Files](https://github.com/01010011011000010111001101001/SAV-Imports-Build-Files)**
-
-Versioned source, build scripts, dependency information and required third-party license notices are maintained separately. Please report reproducible issues without personal paths, credentials or proprietary game files.
+For developers and AI-assisted contributors, the [SAV Imports Build Files repository](https://github.com/01010011011000010111001101001/SAV-Imports-Build-Files) includes the versioned source archive, architecture notes, module guide, build instructions, dependency versions, runtime input manifests and contribution guidelines.
 
 ---
 
 <div align="center">
 
-**SAV IMPORTS · VEHICLE STUDIO**
-
-Built for creators. Designed to be improved.
+**Built for creators. Designed to be improved.**
 
 </div>
