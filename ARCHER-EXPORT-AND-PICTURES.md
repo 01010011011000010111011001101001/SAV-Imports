@@ -13,3 +13,7 @@
 ## Picture-only workshop refresh
 
 Moving, resizing, rotating, lifting, adding or removing a picture reprojects only the picture layer. The fitted car and static workshop geometry, installed-car inventory, camera, and original material slots remain in place. The OpenGL renderer updates the tail of its existing vertex/index buffers; it retains the static prefix and previously loaded workshop texture handles. The fallback reuploads GPU data without rebuilding the workshop. Archer preview tests and a real OpenGL buffer preservation test passed. Native export behavior is unchanged. Build serial: 20261224041001.
+
+## GitHub URL correction
+
+The two repository-owner constants were corrected to 01010011011000010111011001101001. Live program updater metadata and manifest validation passed against the real public release. Program build serial: 20261224045101.

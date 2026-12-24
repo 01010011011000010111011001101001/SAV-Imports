@@ -139,15 +139,15 @@ py -m venv .venv
 .\.venv\Scripts\python.exe rebuild-public-v9.py C:\path\to\runtime-inputs
 ```
 
-This source tree corresponds to the verified Paint refresh build **20261224041001**. See [ARCHER-EXPORT-AND-PICTURES.md](ARCHER-EXPORT-AND-PICTURES.md) and [README-SOURCE.md](README-SOURCE.md) for testing scope and rebuild limitations. Runtime assets and game data are intentionally not checked into Git. The repository retains third-party notices and separate asset licenses; consult [LICENSE](LICENSE) and [THIRD-PARTY-ASSET-NOTICES.md](THIRD-PARTY-ASSET-NOTICES.md).
+This source tree corresponds to the verified repository-link correction build **20261224045101**. The corrected release and catalogue addresses use the official account; the previous updater-bearing builds with the misspelled address require one manual download of the corrected EXE. See [ARCHER-EXPORT-AND-PICTURES.md](ARCHER-EXPORT-AND-PICTURES.md) and [README-SOURCE.md](README-SOURCE.md) for testing scope and rebuild limitations. Runtime assets and game data are intentionally not checked into Git. The repository retains third-party notices and separate asset licenses; consult [LICENSE](LICENSE) and [THIRD-PARTY-ASSET-NOTICES.md](THIRD-PARTY-ASSET-NOTICES.md).
 
 ### Release workflow
 
 1. Make and test changes to the source in Git.
-2. Build and audit the Windows EXE with the verified packaging recipe and required runtime inputs.
-3. Increase the program build serial, regenerate the exact executable size/SHA-256 update manifest, and publish the EXE and manifest together under Releases. The donor cache remains a separate asset.
+2. Increase the program build serial before building and auditing the Windows EXE with the verified packaging recipe and required runtime inputs. Run `python tests/test_repository_links.py` before publishing.
+3. Generate the update manifest with `python scripts/make-update-manifest.py "dist/SAV Imports v1.0.exe"`. Publish the EXE under `SAV.Imports.v1.0.exe` and its manifest together under Releases. The donor cache remains a separate asset.
 
-The [SAV Imports Build Files repository](https://github.com/01010011011000010111011001101001/SAV-Imports-Build-Files) remains available as a historical archive, module guide and Qt source reference.
+Historical source ZIPs and the matching Qt source are preserved under [Source and Dependency Archives](https://github.com/01010011011000010111011001101001/SAV-Imports/releases/tag/source-archives-v1.0.0). See [SCRIPT_GUIDE.md](SCRIPT_GUIDE.md), [AGENTS.md](AGENTS.md), and the [historical build reference](docs/BUILD-FILES-REFERENCE.md).
 
 ---
 

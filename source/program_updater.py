@@ -5,12 +5,12 @@ from pathlib import Path
 from urllib.parse import urlsplit,quote
 from urllib.request import Request,build_opener,HTTPRedirectHandler
 
-OWNER="01010011011000010111001101001"
+OWNER="01010011011000010111011001101001"
 REPO="SAV-Imports"
 RELEASE_API=f"https://api.github.com/repos/{OWNER}/{REPO}/releases/latest"
 RELEASE_PAGE=f"https://github.com/{OWNER}/{REPO}/releases"
 CURRENT_VERSION=(1,0,0)
-CURRENT_BUILD=20261224041001
+CURRENT_BUILD=20261224045101
 MANIFEST_NAME="SAV.Imports.update.json"
 EXE_RE=re.compile(r"SAV[. ]Imports[. ]v[0-9]+(?:\.[0-9]+){1,2}\.exe",re.I)
 HEX=re.compile(r"[a-f0-9]{64}")

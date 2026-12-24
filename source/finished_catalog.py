@@ -11,7 +11,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-OWNER = "01010011011000010111001101001"
+OWNER = "01010011011000010111011001101001"
 PROGRAM_RELEASES = f"https://github.com/{OWNER}/SAV-Imports/releases"
 VEHICLE_RELEASES = f"https://github.com/{OWNER}/SAV-Imports-Vehicles/releases"
 CATALOG_URL = f"https://raw.githubusercontent.com/{OWNER}/SAV-Imports-Vehicles/main/catalog.json"
