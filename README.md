@@ -51,7 +51,8 @@
 - GLB, compatible static binary FBX, and supported ZDR model import.
 - Automatic scale normalization and editable orientation.
 - Part detection and manual selection for wheels, doors, bonnet, boot, rolling side glass, lights and stock steering.
-- Colour-coded ownership, part preview, test movement and manual correction.
+- Colour-coded ownership, part preview, test movement and manual correction. Detected candidates become movable only after explicit approval.
+- Manually add missing tyre geometry to rims, transfer and remove pieces, and delete unwanted detected parts.
 - Guided workflow with precision controls available when needed.
 
 ### Fit & customise
@@ -65,6 +66,7 @@
 ### Paint Studio
 - Body paint, supported material assignment, gloss, gradients and wheel finishes.
 - Tyre-sidewall text, font, size, repeats and supported colour controls.
+- **NEW: Add Picture** — import PNG or JPEG and place it on an eligible body or movable-panel surface. Resize, rotate and lift it slightly (2–20 mm, default 8 mm). Add up to six pictures to create custom livery-style designs. PNG supports transparent cutouts. Pictures persist on save/reopen and export; verified in-game on the Archer.
 - Preview changes on the showroom podium before exporting.
 - Built-in Toyota Supra GT500 and Lancia 037 Stradale starter vehicles.
 
@@ -74,7 +76,7 @@
 - Export compatible native ZDR assets using the bundled verified compiler and resources.
 - Shared SAV Imports menu binding for installed vehicles.
 - VISE compatibility preflight and repair options where applicable.
-- Program updates via GitHub Releases; separate future vehicle-catalog updates.
+- In-app program updates: check, download, verify and install with restart from SAV Imports. Separate vehicle-catalog updates.
 
 > [!NOTE]
 > Automatic detection and paint support depend on the source mesh and materials. Imported tyre-sidewall colour is not supported. Replacement steering wheels are disabled in v1.0 while their fit/rotation workflow is improved; stock steering is retained.
@@ -108,7 +110,7 @@ Original game files are not intended to be modified. Use verified installation l
 
 ## Release & content updates
 
-[Program releases](../../releases) are separate from the vehicle catalogue. The donor cache and application are separate downloads, so subsequent updates need not replace the entire cache automatically.
+Download this updater-enabled version once from [Program releases](../../releases/latest). For future updates, use **Settings → Check for program updates** inside SAV Imports. It downloads and validates the release, then asks to restart and safely replace the EXE with a recoverable backup. The updater reads the small `SAV.Imports.update.json` release asset automatically; users do not install it separately. Program and vehicle updates remain separate, and the donor cache need not be replaced for each program update.
 
 ## Build files & source
 
