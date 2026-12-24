@@ -40,7 +40,7 @@
 2. Place both downloads in the same writable folder. Leave the donor ZIP compressed; SAV Imports locates and verifies it automatically.
 3. Open SAV Imports and allow the first cache restore to complete.
 4. Import a compatible model, review its parts, fit it to a prepared donor, and open Paint Studio.
-5. Use Export & Install with an explicitly compatible runner and local native resources.
+5. Use Export & Install with a compatible runner. The bundled native tools, VISE setup and matching donor references are detected automatically.
 
 > [!IMPORTANT]
 > The compressed donor cache is lossless. The app verifies both the archive and extracted data. Keep the EXE and ZIP together for first startup. Allow additional free space for extraction and working files.
@@ -71,7 +71,7 @@
 ### Garage & installation
 - Performance and Complex Garage options.
 - Browse installed cars on workshop lifts; manage and revisit fitted cars.
-- Export compatible native ZDR assets using verified local tools and resources.
+- Export compatible native ZDR assets using the bundled verified compiler and resources.
 - Shared SAV Imports menu binding for installed vehicles.
 - VISE compatibility preflight and repair options where applicable.
 - Program updates via GitHub Releases; separate future vehicle-catalog updates.
@@ -87,16 +87,24 @@
 | FBX | Supported static binary FBX subset | Editable fitted GLB; compatible native ZDR export |
 | ZDR | Supported native drawable input | Compatible native ZDR export |
 
-Native export requires compatible prepared resources and toolchain. A fresh game installation alone is not enough to generate every required native rig.
+The native export toolchain is bundled; the companion donor ZIP provides the matching prepared references. Arbitrary full-vehicle ZFT import is not supported in v1.0.
 
 ## Requirements
 
 - 64-bit Windows and a supported OpenGL-capable graphics device.
 - Sufficient free disk space for the portable executable, cache extraction and working files.
-- A compatible local runner and verified native resources for in-game installation.
+- A compatible local runner for in-game installation. Keep the donor ZIP alongside the executable.
 - A lawful copy of the game and permission to use the models and parts you import.
 
 Original game files are not intended to be modified. Use verified installation locations and keep backups. Offline validation is distinct from in-game compatibility.
+
+## Known issues / bugs
+
+> [!WARNING]
+> Changing in-game graphics or texture-quality settings while using imported cars can corrupt their materials or shaders. Respawning the vehicle might not fix it; restart the game after changing those settings.
+
+- Material behavior and light support depend on the original mesh and confirmed lamp surfaces.
+- Multi-stop paint gradients and reverse/brake-light behaviour were tested in-game and corrected in the current release.
 
 ## Release & content updates
 
