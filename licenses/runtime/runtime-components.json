@@ -1,0 +1,93 @@
+[
+  {
+    "component": "PySide6-Essentials",
+    "version": "6.12.1",
+    "license_expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "included_notice_files": [
+      "PySide6-Essentials\\pyside6_essentials-6.12.1.dist-info\\licenses\\LicenseRef-Qt-Commercial.txt"
+    ]
+  },
+  {
+    "component": "shiboken6",
+    "version": "6.12.1",
+    "license_expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "included_notice_files": [
+      "shiboken6\\shiboken6-6.12.1.dist-info\\licenses\\LicenseRef-Qt-Commercial.txt"
+    ]
+  },
+  {
+    "component": "numpy",
+    "version": "2.5.5",
+    "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "included_notice_files": [
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\LICENSE.txt",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\ma\\LICENSE",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\LICENSE.md",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md",
+      "numpy\\numpy-2.5.5.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md",
+      "numpy\\numpy\\_core\\include\\numpy\\random\\LICENSE.txt",
+      "numpy\\numpy\\ma\\LICENSE",
+      "numpy\\numpy\\random\\LICENSE.md"
+    ]
+  },
+  {
+    "component": "Pillow",
+    "version": "13.0.0",
+    "license_expression": "MIT-CMU",
+    "included_notice_files": [
+      "Pillow\\pillow-13.0.0.dist-info\\licenses\\LICENSE"
+    ]
+  },
+  {
+    "component": "PyOpenGL",
+    "version": "4.0.0",
+    "license_expression": "BSD-3-Clause",
+    "included_notice_files": [
+      "PyOpenGL\\pyopengl-4.0.0.dist-info\\licenses\\license.txt"
+    ]
+  },
+  {
+    "component": "mmh3",
+    "version": "5.3.2",
+    "license_expression": "MIT License\n\nCopyright (c) 2011-2026 Hajime Senuma\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "included_notice_files": [
+      "mmh3\\mmh3-5.3.2.dist-info\\licenses\\LICENSE"
+    ]
+  },
+  {
+    "component": "zopfli",
+    "version": "0.4.3",
+    "license_expression": "Apache-2.0",
+    "included_notice_files": [
+      "zopfli\\zopfli-0.4.3.dist-info\\licenses\\COPYING"
+    ]
+  },
+  {
+    "component": "zstandard",
+    "version": "0.26.0",
+    "license_expression": "BSD-3-Clause",
+    "included_notice_files": [
+      "zstandard\\zstandard-0.26.0.dist-info\\licenses\\LICENSE"
+    ]
+  },
+  {
+    "component": "PyInstaller",
+    "version": "6.22.3",
+    "license_expression": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)",
+    "included_notice_files": [
+      "PyInstaller\\pyinstaller-6.22.3.dist-info\\licenses\\COPYING.txt"
+    ]
+  }
+]

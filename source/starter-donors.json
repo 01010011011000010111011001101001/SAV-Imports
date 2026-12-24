@@ -1,0 +1,647 @@
+[
+  {
+    "id": "phoenix",
+    "name": "Phoenix (1977)",
+    "class": "Muscle"
+  },
+  {
+    "id": "coquette",
+    "name": "Coquette",
+    "class": "Sports"
+  },
+  {
+    "id": "italirsx",
+    "name": "Itali RSX",
+    "class": "Sports"
+  },
+  {
+    "id": "banshee",
+    "name": "Banshee",
+    "class": "Sports"
+  },
+  {
+    "id": "buffalo",
+    "name": "Buffalo (2007)",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "sultan",
+    "name": "Sultan",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "granger",
+    "name": "Granger",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "emerus",
+    "name": "Emerus",
+    "class": "Super"
+  },
+  {
+    "id": "furia",
+    "name": "Furia",
+    "class": "Super"
+  },
+  {
+    "id": "tempesta",
+    "name": "Tempesta",
+    "class": "Super"
+  },
+  {
+    "id": "thrax",
+    "name": "Thrax",
+    "class": "Super"
+  },
+  {
+    "id": "vitello",
+    "name": "Vitello",
+    "class": "Super"
+  },
+  {
+    "id": "zorrusso",
+    "name": "Zorrusso",
+    "class": "Super"
+  },
+  {
+    "id": "carbonizzare",
+    "name": "Carbonizzare",
+    "class": "Sports"
+  },
+  {
+    "id": "cometretro",
+    "name": "Comet (1988)",
+    "class": "Sports"
+  },
+  {
+    "id": "comet7",
+    "name": "Comet S2",
+    "class": "Sports"
+  },
+  {
+    "id": "coquette4",
+    "name": "Coquette D10",
+    "class": "Sports"
+  },
+  {
+    "id": "elegy",
+    "name": "Elegy (1990)",
+    "class": "Sports"
+  },
+  {
+    "id": "growler",
+    "name": "Growler",
+    "class": "Sports"
+  },
+  {
+    "id": "jugular",
+    "name": "Jugular",
+    "class": "Sports"
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "class": "Sports"
+  },
+  {
+    "id": "cheetah2",
+    "name": "Cheetah (1995)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "coquette2",
+    "name": "Coquette (1964)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "devanity",
+    "name": "Devanity (1959)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "impaler6",
+    "name": "Impaler (1980)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "infernus2",
+    "name": "Infernus (1996)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "wymankitcar",
+    "name": "Kit Car",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "lasso",
+    "name": "Lasso (1990)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "mambagt",
+    "name": "Mamba GT (1964)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "manana",
+    "name": "Manana (1977)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "parkland",
+    "name": "Parkland (1971)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "sentinelclassic2",
+    "name": "Sentinel (1985)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "stanier55",
+    "name": "Stanier (1955)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "sungrazer",
+    "name": "Sungrazer (1961)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "woodland",
+    "name": "Woodland (1985)",
+    "class": "Sports Classics"
+  },
+  {
+    "id": "buccaneer",
+    "name": "Buccaneer (1965)",
+    "class": "Muscle"
+  },
+  {
+    "id": "chino",
+    "name": "Chino (1965)",
+    "class": "Muscle"
+  },
+  {
+    "id": "deviant",
+    "name": "Deviant (1972)",
+    "class": "Muscle"
+  },
+  {
+    "id": "dominator",
+    "name": "Dominator",
+    "class": "Muscle"
+  },
+  {
+    "id": "dominatorclassic",
+    "name": "Dominator (1965)",
+    "class": "Muscle"
+  },
+  {
+    "id": "dominator9",
+    "name": "Dominator GT",
+    "class": "Muscle"
+  },
+  {
+    "id": "gauntlet5",
+    "name": "Gauntlet Custom (1969)",
+    "class": "Muscle"
+  },
+  {
+    "id": "gauntlet4",
+    "name": "Gauntlet Hellfire",
+    "class": "Muscle"
+  },
+  {
+    "id": "ruiner",
+    "name": "Ruiner (1982)",
+    "class": "Muscle"
+  },
+  {
+    "id": "stallion",
+    "name": "Stallion (1968)",
+    "class": "Muscle"
+  },
+  {
+    "id": "transgressor",
+    "name": "Transgressor (1967)",
+    "class": "Muscle"
+  },
+  {
+    "id": "tulip",
+    "name": "Tulip (1972)",
+    "class": "Muscle"
+  },
+  {
+    "id": "tulip2",
+    "name": "Tulip M-100 (1978)",
+    "class": "Muscle"
+  },
+  {
+    "id": "vamos",
+    "name": "Vamos (1974)",
+    "class": "Muscle"
+  },
+  {
+    "id": "slamvan",
+    "name": "Slamvan (1956)",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "schutzen",
+    "name": "Schutzen",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "cypher",
+    "name": "Cypher",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "jubilee",
+    "name": "Jubilee",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "futo",
+    "name": "Futo (1985)",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "windsor2",
+    "name": "Windsor Drop",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "primo",
+    "name": "Primo",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "arcturus",
+    "name": "Arcturus (1993)",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "hustler",
+    "name": "Hustler (1932)",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "akane",
+    "name": "Akane",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "schafter3",
+    "name": "Schafter V12",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "sugoi",
+    "name": "Sugoi",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "impaler5",
+    "name": "Impaler SZ (1995)",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "vigero3",
+    "name": "Vigero ZX Convertible",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "lowline",
+    "name": "Lowline",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "penumbraff",
+    "name": "Penumbra FF (1997)",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "feroci",
+    "name": "Feroci (1998)",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "zion2",
+    "name": "APOC",
+    "class": "Coupes & Sedans"
+  },
+  {
+    "id": "riataclassic",
+    "name": "Riata (1970)",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "bobcatxl",
+    "name": "Bobcat XL (1984)",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "contender",
+    "name": "Contender",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "sandkingxt",
+    "name": "Sandking XT",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "astron",
+    "name": "Astron",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "picador",
+    "name": "Picador (1972)",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "riata",
+    "name": "Riata",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "reclaimer",
+    "name": "Reclaimer",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "declasse500",
+    "name": "Bobcat 500 (1955)",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "kamacho",
+    "name": "Kamacho",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "yosemite1500",
+    "name": "Yosemite 1500",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "aleutian",
+    "name": "Aleutian",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "granger3600lx",
+    "name": "Granger 3600LX",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "rebel",
+    "name": "Rebel (1984)",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "caracara4x4",
+    "name": "Caracara 4x4",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "toros",
+    "name": "Toros",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "dorado",
+    "name": "Dorado",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "hellion",
+    "name": "Hellion (1995)",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "crawler",
+    "name": "Crawler (1982)",
+    "class": "SUVs & Pickups"
+  },
+  {
+    "id": "airbus",
+    "name": "Airport Bus",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "boxville",
+    "name": "Boxville",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "burrito",
+    "name": "Burrito (1998)",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "bus2",
+    "name": "Bus",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "bus2_dmg",
+    "name": "Bus (Damaged)",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "journey",
+    "name": "Journey (1978)",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "moocher",
+    "name": "Moocher (1983)",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "rentalbus",
+    "name": "Rental Bus",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "rumpo",
+    "name": "Rumpo",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "shifter",
+    "name": "Shifter",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "shuttle",
+    "name": "Shuttle",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "minivan",
+    "name": "Sojourn",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "speedo",
+    "name": "Speedo",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "spritz",
+    "name": "Spritz",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "taco",
+    "name": "Taco Van",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "vivanite",
+    "name": "Vivanite",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "youga2",
+    "name": "Youga (1974)",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "yougaxl",
+    "name": "Youga XL (1979)",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "trotter",
+    "name": "Trotter (1995)",
+    "class": "Vans & Buses"
+  },
+  {
+    "id": "ambulance",
+    "name": "Ambulance",
+    "class": "Emergency & Military"
+  },
+  {
+    "id": "ambulance2",
+    "name": "Ambulance",
+    "class": "Emergency & Military"
+  },
+  {
+    "id": "patriot3",
+    "name": "Patriot (1992)",
+    "class": "Emergency & Military"
+  },
+  {
+    "id": "riot",
+    "name": "Police Riot",
+    "class": "Emergency & Military"
+  },
+  {
+    "id": "firetruk2",
+    "name": "Pumper",
+    "class": "Emergency & Military"
+  },
+  {
+    "id": "ridgway",
+    "name": "Ridgway",
+    "class": "Emergency & Military"
+  },
+  {
+    "id": "stockade",
+    "name": "Stockade (1999)",
+    "class": "Emergency & Military"
+  },
+  {
+    "id": "benson",
+    "name": "Benson (1997)",
+    "class": "Industrial & Utility"
+  },
+  {
+    "id": "tiptruck",
+    "name": "D7700",
+    "class": "Industrial & Utility"
+  },
+  {
+    "id": "guardiantx2",
+    "name": "Guardian TX2",
+    "class": "Industrial & Utility"
+  },
+  {
+    "id": "iota",
+    "name": "Iota",
+    "class": "Industrial & Utility"
+  },
+  {
+    "id": "mule",
+    "name": "Mule",
+    "class": "Industrial & Utility"
+  },
+  {
+    "id": "ripley",
+    "name": "Ripley",
+    "class": "Industrial & Utility"
+  },
+  {
+    "id": "airtug",
+    "name": "Airtug",
+    "class": "Industrial & Utility"
+  },
+  {
+    "id": "golfcarthotrod",
+    "name": "Golfer (1932)",
+    "class": "Industrial & Utility"
+  },
+  {
+    "id": "telehandler",
+    "name": "TH42 Telehandler",
+    "class": "Industrial & Utility"
+  },
+  {
+    "id": "bison4",
+    "name": "Bison (1995)",
+    "class": "Off-Road"
+  },
+  {
+    "id": "dominatorbuggy",
+    "name": "Dominator Buggy (1967)",
+    "class": "Off-Road"
+  },
+  {
+    "id": "bfinjection4",
+    "name": "Injection (1973)",
+    "class": "Off-Road"
+  },
+  {
+    "id": "mesa",
+    "name": "Mesa",
+    "class": "Off-Road"
+  },
+  {
+    "id": "outlaw",
+    "name": "Outlaw",
+    "class": "Off-Road"
+  },
+  {
+    "id": "bandito",
+    "name": "Bandito (1977)",
+    "class": "Off-Road"
+  },
+  {
+    "id": "blast",
+    "name": "Blast",
+    "class": "Off-Road"
+  },
+  {
+    "id": "wastelander",
+    "name": "Wastelander",
+    "class": "Off-Road"
+  }
+]

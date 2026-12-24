@@ -67,7 +67,7 @@
 - Body paint, supported material assignment, gloss, gradients and wheel finishes.
 - Tyre-sidewall text, font, size, repeats and supported colour controls.
 - **NEW: Add Picture** — import PNG or JPEG and place it on an eligible body or movable-panel surface. Resize, rotate and lift it slightly (2–20 mm, default 8 mm). Add up to six pictures to create custom livery-style designs. PNG supports transparent cutouts. Pictures persist on save/reopen and export; verified in-game on the Archer.
-- Preview changes on the showroom podium before exporting.
+- Preview changes on the showroom podium before exporting; picture adjustments update the picture layer without reloading the entire workshop.
 - Built-in Toyota Supra GT500 and Lancia 037 Stradale starter vehicles.
 
 ### Garage & installation
@@ -114,7 +114,40 @@ Download this updater-enabled version once from [Program releases](../../release
 
 ## Build files & source
 
-For developers and AI-assisted contributors, the [SAV Imports Build Files repository](https://github.com/01010011011000010111001101001/SAV-Imports-Build-Files) includes the versioned source archive, architecture notes, module guide, build instructions, dependency versions, runtime input manifests and contribution guidelines.
+The reviewed application source now lives directly in this repository. Developers can browse files, clone the project, and propose changes without downloading a source ZIP. The compiled Windows application, donor cache, and update manifest remain under [Releases](../../releases/latest).
+
+### Repository layout
+
+| Path | Purpose |
+| --- | --- |
+| [source/](source/) | SAV Imports application, Qt UI, import, fitting, paint, export, and reviewed vendor source |
+| [texture-encoder/](texture-encoder/) | Native texture encoder, Cargo lockfile, and vendored Rust dependencies |
+| [requirements.txt](requirements.txt) | Version-locked Python dependencies |
+| [rebuild-public-v9.py](rebuild-public-v9.py) | Windows packaging recipe |
+| [runtime-input-index-public.json](runtime-input-index-public.json) | Required authorized non-code runtime inputs and checksums |
+| [README-SOURCE.md](README-SOURCE.md) | Corresponding source, build and distribution guidance |
+
+### Build from source
+
+Clone the repository on Windows and create a compatible 64-bit Python environment. Install the pinned requirements and compatible Rust/Cargo toolchain. Obtain the authorized runtime inputs described in the manifest, or use [recover-v1.0-runtime-inputs.py](recover-v1.0-runtime-inputs.py) with the matching published executable to verify and recover supported inputs.
+
+```powershell
+git clone https://github.com/01010011011000010111011001101001/SAV-Imports.git
+cd SAV-Imports
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe rebuild-public-v9.py C:\path\to\runtime-inputs
+```
+
+This source tree corresponds to the verified Paint refresh build **20261224041001**. See [ARCHER-EXPORT-AND-PICTURES.md](ARCHER-EXPORT-AND-PICTURES.md) and [README-SOURCE.md](README-SOURCE.md) for testing scope and rebuild limitations. Runtime assets and game data are intentionally not checked into Git. The repository retains third-party notices and separate asset licenses; consult [LICENSE](LICENSE) and [THIRD-PARTY-ASSET-NOTICES.md](THIRD-PARTY-ASSET-NOTICES.md).
+
+### Release workflow
+
+1. Make and test changes to the source in Git.
+2. Build and audit the Windows EXE with the verified packaging recipe and required runtime inputs.
+3. Increase the program build serial, regenerate the exact executable size/SHA-256 update manifest, and publish the EXE and manifest together under Releases. The donor cache remains a separate asset.
+
+The [SAV Imports Build Files repository](https://github.com/01010011011000010111011001101001/SAV-Imports-Build-Files) remains available as a historical archive, module guide and Qt source reference.
 
 ---
 

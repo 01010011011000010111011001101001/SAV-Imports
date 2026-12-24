@@ -1,0 +1,8 @@
+# SAV Imports v1.0 export hotfix
+
+The bundled Vehicle Forge Python compiler must have a texture encoder; v1.0 omitted it. The updated build includes only the image-to-native-texture functionality, without the former stock-startup command. Source and locked dependencies are under `texture-encoder/`. Run `cargo build --release --locked --offline` there, or `python rebuild-public-v9.py <verified-runtime-input-folder>` to build the Windows application (with the previously documented Python dependencies). The latter invokes Cargo automatically. Existing optional local resource inputs still apply; the game and native resources must be compatible. The donor ZIP is unchanged.
+
+The texture-only encoder derives from Vehicle Forge, GPL-3.0-only; upstream attribution and license are retained. OpenRage and the remaining vendored dependencies retain their individual license terms.
+
+## Complete automatic resource setup
+The native resource resolver now prefers pinned embedded metadata scripts and the authorized build-1.0.2.1 stock registration reference; the carrier header is authored from the verified standalone resource layout when no user-provided carrier exists. The official VISE bundle is located and hash-checked automatically. The matching donor ZIP restores the donor library and Phoenix references. Compatible runner selection and the closed-game safeguard remain in place. The non-code resource manifest includes the new registration reference; do not substitute arbitrary game data or publish unlicensed additional resources. The actual metadata scripts are included in source/vendor/meta-tools.

@@ -1,0 +1,78 @@
+use std::collections::{BTreeMap, BTreeSet};
+
+use super::*;
+
+/// The words `table` gives the ids of `claim`, as a set.
+fn drawn(table: &[u64], claim: &SlodClaim) -> BTreeSet<u64> {
+    (claim.ids.iter())
+        .map(|id| table.get(usize::from(*id)).copied().unwrap_or(0))
+        .collect()
+}
+
+/// The words `claim` states, as a set.
+fn own(claim: &SlodClaim) -> BTreeSet<u64> {
+    claim.words.iter().copied().collect()
+}
+
+/// The next number of a xorshift sequence.
+fn next(x: &mut u64) -> u64 {
+    *x ^= *x << 13;
+    *x ^= *x >> 7;
+    *x ^= *x << 17;
+    *x
+}
+
+#[test]
+fn a_made_up_world_is_solved_to_its_truth_but_for_ids_no_list_tells_apart() {
+    const IDS: u64 = 40;
+    let truth = |id: u16| 0x5000_0000_0000_0000 | (u64::from(id) * 0x9E37_79B9 + 1);
+    let mut x = 0x2545_F491_4F6C_DD1D_u64;
+    let mut claims = Vec::new();
+    for _ in 0..120 {
+        let size = 1 + next(&mut x) % 6;
+        let ids: BTreeSet<u16> = (0..size).map(|_| (next(&mut x) % IDS) as u16).collect();
+        let words: BTreeSet<u64> = ids.iter().map(|id| truth(*id)).collect();
+        claims.push(SlodClaim {
+            ids: ids.into_iter().collect(),
+            words: words.into_iter().collect(),
+        });
+    }
+    let table = solve(&claims);
+    // Ids that occur in the same lists, and only those, cannot be told apart.
+    let mut lists_of: BTreeMap<u16, Vec<usize>> = BTreeMap::new();
+    for (at, c) in claims.iter().enumerate() {
+        for id in &c.ids {
+            lists_of.entry(*id).or_default().push(at);
+        }
+    }
+    for (id, lists) in &lists_of {
+        let twin = (lists_of.iter()).any(|(other, theirs)| other != id && theirs == lists);
+        let got = table.get(usize::from(*id)).copied().unwrap_or(0);
+        assert_ne!(got, 0, "id {id} is settled");
+        assert!(
+            twin || got == truth(*id),
+            "id {id} has no twin and is wrong"
+        );
+    }
+    for c in &claims {
+        assert_eq!(drawn(&table, c), own(c));
+    }
+    // A control: the same lists with each list's ids moved to another list contradict it.
+    let mut ids: Vec<Vec<u16>> = claims.iter().map(|c| c.ids.clone()).collect();
+    ids.rotate_left(1);
+    let moved: Vec<SlodClaim> = (claims.iter().zip(ids))
+        .map(|(c, ids)| SlodClaim {
+            ids,
+            words: c.words.clone(),
+        })
+        .collect();
+    let wrong = solve(&moved);
+    let exact = (moved.iter())
+        .filter(|c| drawn(&wrong, c) == own(c))
+        .count();
+    assert!(
+        exact < claims.len() / 2,
+        "{exact} of {} lists",
+        claims.len()
+    );
+}

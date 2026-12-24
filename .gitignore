@@ -1,0 +1,21 @@
+# Local development and generated runtime files
+.venv/
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+/runtime-inputs/
+/runtime-inputs-local/
+/exports/
+/temp/
+/state/
+/logs/
+.env
+.env.*
+*.exe
+*.rpf
+*.zft
+*.zdr
+*.ztyp
+*.cache
+*.sav-project.json

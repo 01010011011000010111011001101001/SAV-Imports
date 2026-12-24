@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "cars": [
+    {
+      "id": "supra-gt500",
+      "name": "Toyota Supra GT500",
+      "status": "Offline fit and full geometry verified; no in-game driving certification",
+      "model": "supra-gt500/model.glb",
+      "project": "supra-gt500/project.sav-project.json",
+      "preview": "supra-gt500/preview.glb",
+      "model_sha256": "4a55541167f52693f001e928c6985934fde36ccba933890938be9eeade9eb8aa",
+      "project_sha256": "4710756e0b0da86d1e9a916f0abd6360ab8f4049bd523608253d0dcca10f728f",
+      "preview_sha256": "612613cd1047bce440351fab3119a338942a848a9683e9e9fc39200daa63cc3e",
+      "paint": {
+        "colour": null,
+        "materials": [
+          12
+        ],
+        "solid": false,
+        "finish": "Original",
+        "gradient": null,
+        "secondary": {
+          "colour": null,
+          "materials": [],
+          "solid": false,
+          "finish": "Original",
+          "gradient": null
+        },
+        "interior": {
+          "colour": null,
+          "materials": [],
+          "solid": false,
+          "finish": "Original",
+          "gradient": null
+        },
+        "assignment_reviewed": false
+      },
+      "donor": "coquette",
+      "redistribution": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "source_urls": [
+        "https://sketchfab.com/3d-models/toyota-supra-gt500-wwwvecarzcom-8b0fcf1219b84898a7da17073bf24bc6",
+        "https://sketchfab.com/3d-models/toyota-supra-gt500-2005-5304482b7dae47139228c9714f652a1d"
+      ]
+    },
+    {
+      "id": "lancia-037",
+      "name": "Lancia 037 Stradale",
+      "status": "Offline fit verified; no light fitting, no in-game driving certification",
+      "model": "lancia-037/model-prepared.glb",
+      "project": "lancia-037/project.sav-project.json",
+      "preview": "lancia-037/preview.glb",
+      "model_sha256": "9acb7cb328f69b8aace603fbca86f1aea457c8e12815da9a23523ea3ae325fae",
+      "project_sha256": "e95bfa1154c3d80d473e2624dd3508ab4c3347a39ccbafd05eaf846010aef955",
+      "preview_sha256": "a6b3060ecb4a10870bb1bfaf097682eb8859ca90f2e78f14eeb82cf485fdae14",
+      "paint": {
+        "assignment_reviewed": false,
+        "colour": null,
+        "finish": "Gloss",
+        "gradient": [
+          {
+            "colour": "#694995",
+            "position": 0.0
+          },
+          {
+            "colour": "#e3e0dd",
+            "position": 0.125
+          },
+          {
+            "colour": "#d8b820",
+            "position": 0.25
+          },
+          {
+            "colour": "#694995",
+            "position": 0.375
+          },
+          {
+            "colour": "#b66ec6",
+            "position": 0.5
+          },
+          {
+            "colour": "#66426e",
+            "position": 0.625
+          },
+          {
+            "colour": "#171717",
+            "position": 0.75
+          },
+          {
+            "colour": "#8638bd",
+            "position": 1.0
+          }
+        ],
+        "interior": {
+          "colour": null,
+          "finish": "Original",
+          "gradient": null,
+          "materials": [],
+          "solid": false
+        },
+        "materials": [
+          18
+        ],
+        "secondary": {
+          "colour": null,
+          "finish": "Original",
+          "gradient": null,
+          "materials": [],
+          "solid": false
+        },
+        "solid": false
+      },
+      "donor": "coquette",
+      "redistribution": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "original_model": "lancia-037/model.glb",
+      "original_model_sha256": "06103762817b4c9d507582708e89b3d7588533040716c71097ed025a48df9496",
+      "source_urls": [
+        "https://sketchfab.com/3d-models/lancia-037-stradale-1978-36f1c5964de14e0088d828e88a3749b9"
+      ]
+    }
+  ]
+}

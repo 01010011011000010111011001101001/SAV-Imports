@@ -1,0 +1,3 @@
+# Native gradient and reverse-light fixes
+
+The native export compiler uses a 1024 × 1024 repeated-row gradient map to avoid black stripes from the previous 4096 × 1 texture layout. The editable fitted GLB, colour stops, UVs and topology remain intact; the change is restricted to marked gradient materials in native conversion. The fitted eight-stop Supra GT500 and Bugatti Divo were verified in-game. With fitted brake-light surfaces, reversing now illuminates them in addition to ordinary braking and the existing hazard behavior. The driver pedal and signed longitudinal speed are used; no unrelated light geometry is invented. Both fixes were confirmed in-game before this rebuild. The donor ZIP remains unchanged.

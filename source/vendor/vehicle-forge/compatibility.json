@@ -1,0 +1,13 @@
+{
+  "product": "Vehicle Forge",
+  "version": "0.1.0-dev.1",
+  "companion": "0.1.0-dev.1",
+  "startupAbi": 1,
+  "localPackageSchema": 1,
+  "handlingRevision": 2,
+  "gameBuild": "1.0.2.1",
+  "platform": "windows-x64",
+  "runnerFamilies": ["LARP City", "Vodka 0.7.2"],
+  "nativeAcceptance": "pending",
+  "distribution": "withheld"
+}

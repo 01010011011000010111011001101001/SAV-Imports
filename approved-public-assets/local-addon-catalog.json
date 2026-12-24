@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "distribution": "CC BY 4.0 curated asset collection",
+  "entries": [
+    {
+      "id": "bbs_ch-r__goodyear_eagle_f1_supercar_3",
+      "label": "BBS CH-R + Goodyear Eagle F1 Supercar 3",
+      "path": "sketchfab-originals/bbs_ch-r__goodyear_eagle_f1_supercar_3.glb",
+      "sha256": "13f49db6c704099dbe1f619d888054446cb722b7710f9354af78fa09f326fa72",
+      "triangles": 20744,
+      "thumbnail": "thumbnails/bbs_ch-r__goodyear_eagle_f1_supercar_3.jpg",
+      "thumbnail_sha256": "a776a7d0ce7116deb4b0e1b7ed9394b1e1ab6c61a469a182b00f4d6a40264c69",
+      "fit_note": "Authored orientation and scale retained; confirm placement in preview.",
+      "complete_wheel": true,
+      "kind": "wheel",
+      "provenance": {
+        "author": "Mozzarellarch (https://sketchfab.com/mozzarellarch)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/bbs-ch-r-goodyear-eagle-f1-supercar-3-2acc32fc79684a2c8b7df9faaa5a5c35",
+        "title": "BBS CH-R + Goodyear Eagle F1 Supercar 3"
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "bbs_rs16_tuner_car_wheel",
+      "label": "BBS RS16 Tuner Car Wheel",
+      "path": "variants/bbs-rs16-actual-wheel.glb",
+      "sha256": "a8208e6c40b27a9aa64817cf635d90656c75042b8052c19783bc5504e6d5d555",
+      "triangles": 11482,
+      "thumbnail": "thumbnails/bbs_rs16_tuner_car_wheel.jpg",
+      "thumbnail_sha256": "388f9c067fcab26bd7c851b78986ffc6f41e513503890ddce75766ba208708b8",
+      "fit_note": "Isolated actual wheel; two remote presentation objects excluded. Preview diameter nominally 650mm; fit to your exact donor.",
+      "complete_wheel": true,
+      "kind": "wheel",
+      "provenance": {
+        "author": "Martin Trafas (https://sketchfab.com/Bexxie)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/bbs-rs16-tuner-car-wheel-4e50d45e5ff04d00927a50c150e088c1",
+        "title": "BBS RS16 Tuner Car Wheel",
+        "modifications": "Isolated the actual rim, tyre and trim from the source presentation layout; removed only two off-wheel display meshes and applied uniform scale to approximate 650mm tyre diameter by SAV Imports."
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "bcl-assembled-wing-bracket-1",
+      "label": "BCL Complete Wing - Bracket 1 (High)",
+      "path": "variants/bcl-assembled-wing-bracket-1.glb",
+      "sha256": "027fe5f3b654ce0d36a2281ba208d0cdf36b7b414248bce061b7d4c885facc8a",
+      "triangles": 3966,
+      "thumbnail": "thumbnails/bcl-assembled-wing-bracket-1.jpg",
+      "thumbnail_sha256": "fd22e353fc5124daeaa7af7afe4bc60096c07c1865f4b68a1742a019cf125542",
+      "mode": "assembly",
+      "dimensions_m": [
+        1.55,
+        0.4893458440495414,
+        0.47748075749197255
+      ],
+      "fit_note": "Full three-piece wing with its hardware and one bracket pair. Check both mounting feet in your car preview.",
+      "complete_spoiler": true,
+      "kind": "spoiler",
+      "provenance": {
+        "author": "Socksthecat (https://sketchfab.com/Socksthecat)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/big-country-labs-style-spoiler-wing-a0e040a6c7aa40babe210e9e7637a846",
+        "title": "Big Country Labs Style Spoiler Wing",
+        "modifications": "Assembled the original wing three surfaces with this matching pair of brackets; separated other kit pieces and normalized axes and scale."
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "bcl-assembled-wing-bracket-2",
+      "label": "BCL Complete Wing - Bracket 2 (High)",
+      "path": "variants/bcl-assembled-wing-bracket-2.glb",
+      "sha256": "58182043dda3784321cc2b433313ec2d047ae2f5970423ee84822056ebbb460e",
+      "triangles": 4534,
+      "thumbnail": "thumbnails/bcl-assembled-wing-bracket-2.jpg",
+      "thumbnail_sha256": "2a382dd8168da9cf1eb9ff5f28c6e2a5f40eff5f091b173b46ba6013c7836335",
+      "mode": "assembly",
+      "dimensions_m": [
+        1.55,
+        0.48934590181201815,
+        0.4774807779985689
+      ],
+      "fit_note": "Full three-piece wing with its hardware and one bracket pair. Check both mounting feet in your car preview.",
+      "complete_spoiler": true,
+      "kind": "spoiler",
+      "provenance": {
+        "author": "Socksthecat (https://sketchfab.com/Socksthecat)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/big-country-labs-style-spoiler-wing-a0e040a6c7aa40babe210e9e7637a846",
+        "title": "Big Country Labs Style Spoiler Wing",
+        "modifications": "Assembled the original wing three surfaces with this matching pair of brackets; separated other kit pieces and normalized axes and scale."
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "bcl-assembled-wing-bracket-3",
+      "label": "BCL Complete Wing - Bracket 3 (High)",
+      "path": "variants/bcl-assembled-wing-bracket-3.glb",
+      "sha256": "2174081a3c701137f04429750a05047d9debe96a35ca72bfe28c2cf59dc45625",
+      "triangles": 4446,
+      "thumbnail": "thumbnails/bcl-assembled-wing-bracket-3.jpg",
+      "thumbnail_sha256": "b023430d8c7229e909ac0eae530641179a83ace91e8c9cb5bd58ca685907eaea",
+      "mode": "assembly",
+      "dimensions_m": [
+        1.55,
+        0.4879927238696759,
+        0.45885013190195584
+      ],
+      "fit_note": "Full three-piece wing with its hardware and one bracket pair. Check both mounting feet in your car preview.",
+      "complete_spoiler": true,
+      "kind": "spoiler",
+      "provenance": {
+        "author": "Socksthecat (https://sketchfab.com/Socksthecat)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/big-country-labs-style-spoiler-wing-a0e040a6c7aa40babe210e9e7637a846",
+        "title": "Big Country Labs Style Spoiler Wing",
+        "modifications": "Assembled the original wing three surfaces with this matching pair of brackets; separated other kit pieces and normalized axes and scale."
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "bcl-assembled-wing-bracket-4",
+      "label": "BCL Complete Wing - Bracket 4 (Low)",
+      "path": "variants/bcl-assembled-wing-bracket-4.glb",
+      "sha256": "7c06361be9b31f522259d575dddfe3a1e65c72b01c5b5c5f786e4610d7b2397a",
+      "triangles": 3918,
+      "thumbnail": "thumbnails/bcl-assembled-wing-bracket-4.jpg",
+      "thumbnail_sha256": "849a51d0fd1b60193d310e1edd2673f84fa80247de84e328df6c933c6e6d8887",
+      "mode": "assembly",
+      "dimensions_m": [
+        1.55,
+        0.2959753020383999,
+        0.45885013190195584
+      ],
+      "fit_note": "Full three-piece wing with its hardware and one bracket pair. Check both mounting feet in your car preview.",
+      "complete_spoiler": true,
+      "kind": "spoiler",
+      "provenance": {
+        "author": "Socksthecat (https://sketchfab.com/Socksthecat)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/big-country-labs-style-spoiler-wing-a0e040a6c7aa40babe210e9e7637a846",
+        "title": "Big Country Labs Style Spoiler Wing",
+        "modifications": "Assembled the original wing three surfaces with this matching pair of brackets; separated other kit pieces and normalized axes and scale."
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "free_wheels_-_lamborghini_sian_-_sdc",
+      "label": "(FREE) Wheels - Lamborghini Sian - SDC",
+      "path": "sketchfab-originals/free_wheels_-_lamborghini_sian_-_sdc.glb",
+      "sha256": "6ce417387ea412ec355f7ee7f52bb946344fa2791c3d8c2df59e656d57c1d305",
+      "triangles": 210067,
+      "thumbnail": "thumbnails/free_wheels_-_lamborghini_sian_-_sdc.jpg",
+      "thumbnail_sha256": "c28e6410fce176892f35c75cbcbd578e5bdf48e0dff8e415186fa99131c51d62",
+      "fit_note": "Authored orientation and scale retained; confirm placement in preview.",
+      "complete_wheel": true,
+      "kind": "wheel",
+      "provenance": {
+        "author": "SDC PERFORMANCE™️ (https://sketchfab.com/3Duae)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/free-wheels-lamborghini-sian-sdc-ee30653ce3eb49aa89dffc4a73f471e5",
+        "title": "(FREE) Wheels - Lamborghini Sian - SDC"
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "free_wheels_sdc_-_pure_performance",
+      "label": "(FREE) Wheels SDC - Pure Performance",
+      "path": "sketchfab-originals/free_wheels_sdc_-_pure_performance.glb",
+      "sha256": "794d1b3dd5946a3a09c987ea40a6bff3fd1bcd554ce4dabdef18d046b4e1874b",
+      "triangles": 121845,
+      "thumbnail": "thumbnails/free_wheels_sdc_-_pure_performance.jpg",
+      "thumbnail_sha256": "358fbbe5da37e153249cb9152abdea046b9838ef91450ca2dd994eb7e04770b0",
+      "fit_note": "Authored orientation and scale retained; confirm placement in preview.",
+      "complete_wheel": true,
+      "kind": "wheel",
+      "provenance": {
+        "author": "SDC PERFORMANCE™️ (https://sketchfab.com/3Duae)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/free-wheels-sdc-pure-performance-eebae2592aa94ffabc886694bb6d096c",
+        "title": "(FREE) Wheels SDC - Pure Performance"
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "race_car_driver_seat",
+      "label": "Race car driver seat",
+      "path": "sketchfab-originals/race_car_driver_seat.glb",
+      "sha256": "3f4c60004358851ea150c072b5e777f4b6514b0808d469b28cb4b1aa2fec9024",
+      "triangles": 178816,
+      "thumbnail": "thumbnails/race_car_driver_seat.jpg",
+      "thumbnail_sha256": "6e752d146b1351a2c3528dfaf0bd3fa4ef74ed32e0ed4aed66f991d1c8b01439",
+      "fit_note": "Authored orientation and scale retained; confirm placement in preview.",
+      "kind": "seat",
+      "provenance": {
+        "author": "Dharaneesh (https://sketchfab.com/Dharaneesh_14)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/race-car-driver-seat-8ba16675056c488f94abfd54eea70b44",
+        "title": "Race car driver seat"
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "realistic-jdm-rim-1",
+      "label": "Realistic JDM Wheel 1",
+      "path": "variants/realistic-jdm-rim-1-matched-wheel.glb",
+      "sha256": "f6b8386dcb0ff6073a89f7838bc700751785904ca1aa8b95b3e0a1f1cca0fcde",
+      "triangles": 29248,
+      "thumbnail": "thumbnails/realistic-jdm-rim-1.jpg",
+      "thumbnail_sha256": "b7c93dc7d0c870a137641528ef2d6850d2e5b2fe1d1f4a80ed258ad170a979d2",
+      "mode": "individual",
+      "dimensions_m": [
+        0.2528536885602261,
+        0.5782566521676163,
+        0.5782566521675891
+      ],
+      "complete_wheel": true,
+      "kind": "wheel",
+      "provenance": {
+        "author": "Visthétique (https://sketchfab.com/visthetique)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/realistic-jdm-rim-pack-6c0fab94636e4c60b2c2f766fe7f477f",
+        "title": "Realistic JDM Rim Pack",
+        "modifications": "Isolated this complete authored rim-and-tire set, normalized its wheel axle and oriented it for SAV Imports."
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "realistic-jdm-rim-2",
+      "label": "Realistic JDM Wheel 2",
+      "path": "variants/realistic-jdm-rim-2-matched-wheel.glb",
+      "sha256": "86e608e81c4c214b660133c94e57c9dddc3b90702d6ae1156774a172ec6104ef",
+      "triangles": 53798,
+      "thumbnail": "thumbnails/realistic-jdm-rim-2.jpg",
+      "thumbnail_sha256": "e31d8872a1ff3243ada0a08c10b647fb90b1d2341bd54017c17045fe08a8822e",
+      "mode": "individual",
+      "dimensions_m": [
+        0.2522477827032107,
+        0.5767044557961605,
+        0.5767045093649079
+      ],
+      "complete_wheel": true,
+      "kind": "wheel",
+      "provenance": {
+        "author": "Visthétique (https://sketchfab.com/visthetique)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/realistic-jdm-rim-pack-6c0fab94636e4c60b2c2f766fe7f477f",
+        "title": "Realistic JDM Rim Pack",
+        "modifications": "Isolated this complete authored rim-and-tire set, normalized its wheel axle and oriented it for SAV Imports."
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "realistic-jdm-rim-3",
+      "label": "Realistic JDM Wheel 3",
+      "path": "variants/realistic-jdm-rim-3-matched-wheel.glb",
+      "sha256": "ef1983a51db1f916d81b78c987e61fabb92cd7f73884ffeaef37523e1ef68f89",
+      "triangles": 55658,
+      "thumbnail": "thumbnails/realistic-jdm-rim-3.jpg",
+      "thumbnail_sha256": "6ad9e42b17e982038afa0ef1cdb1ce04a5c7c06886e5284f86a4d70ffd462264",
+      "mode": "individual",
+      "dimensions_m": [
+        0.25429537298782023,
+        0.5815535816535261,
+        0.5815535816535254
+      ],
+      "complete_wheel": true,
+      "kind": "wheel",
+      "provenance": {
+        "author": "Visthétique (https://sketchfab.com/visthetique)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/realistic-jdm-rim-pack-6c0fab94636e4c60b2c2f766fe7f477f",
+        "title": "Realistic JDM Rim Pack",
+        "modifications": "Isolated this complete authored rim-and-tire set, normalized its wheel axle and oriented it for SAV Imports."
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "realistic-jdm-rim-4",
+      "label": "Realistic JDM Wheel 4",
+      "path": "variants/realistic-jdm-rim-4-matched-wheel.glb",
+      "sha256": "d98be09c8a8093b1b2a3269b27a8b27d0ea76a259ec1850964b583da63542efe",
+      "triangles": 48254,
+      "thumbnail": "thumbnails/realistic-jdm-rim-4.jpg",
+      "thumbnail_sha256": "c7c0fa56432b815c05c8154145ce4e172148061526d09f4e8279c27080a22bce",
+      "mode": "individual",
+      "dimensions_m": [
+        0.2545664579686355,
+        0.5821736935250392,
+        0.5821736935250372
+      ],
+      "complete_wheel": true,
+      "kind": "wheel",
+      "provenance": {
+        "author": "Visthétique (https://sketchfab.com/visthetique)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/realistic-jdm-rim-pack-6c0fab94636e4c60b2c2f766fe7f477f",
+        "title": "Realistic JDM Rim Pack",
+        "modifications": "Isolated this complete authored rim-and-tire set, normalized its wheel axle and oriented it for SAV Imports."
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    },
+    {
+      "id": "universal_spoiler_1",
+      "label": "Universal Spoiler 1",
+      "path": "sketchfab-originals/universal_spoiler_1.glb",
+      "sha256": "3181a43d3f2a6e8b367f44d825b26b72f513551a98facca3f68e59686bc4760c",
+      "triangles": 1808,
+      "thumbnail": "thumbnails/universal_spoiler_1.jpg",
+      "thumbnail_sha256": "35a8ac1ce5c780b5dbc42e78de3824d9a68eb9726970bda5c9ed19bd094054b2",
+      "fit_note": "Authored orientation and scale retained; confirm placement in preview.",
+      "complete_spoiler": true,
+      "kind": "spoiler",
+      "provenance": {
+        "author": "the_86_guy (https://sketchfab.com/the_86_guy)",
+        "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+        "source": "https://sketchfab.com/3d-models/universal-spoiler-1-5e118ed64b6b4cdb9b5a2931c06a0bc4",
+        "title": "Universal Spoiler 1"
+      },
+      "status": "Private bundled asset",
+      "variants": []
+    }
+  ]
+}

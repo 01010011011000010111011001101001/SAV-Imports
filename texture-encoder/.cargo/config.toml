@@ -1,0 +1,10 @@
+[source.crates-io]
+replace-with = "vendored-sources"
+
+[source."git+https://github.com/ragetools/openrage?rev=5f5c0d5dd4e38c6938434a289377b9694ededafc"]
+git = "https://github.com/ragetools/openrage"
+rev = "5f5c0d5dd4e38c6938434a289377b9694ededafc"
+replace-with = "vendored-sources"
+
+[source.vendored-sources]
+directory = "vendor"
